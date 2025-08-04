@@ -1,0 +1,2031 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Potholes",
+      "icon": "🕳️",
+      "department": "Public Works",
+      "sla_hours": 48
+    },
+    {
+      "id": 2,
+      "name": "Garbage Dumps",
+      "icon": "🗑️",
+      "department": "Sanitation",
+      "sla_hours": 12
+    },
+    {
+      "id": 3,
+      "name": "Waterlogging",
+      "icon": "💧",
+      "department": "Drainage",
+      "sla_hours": 24
+    },
+    {
+      "id": 4,
+      "name": "Streetlight Outages",
+      "icon": "💡",
+      "department": "Electricity",
+      "sla_hours": 72
+    },
+    {
+      "id": 5,
+      "name": "Open Manholes",
+      "icon": "⚠️",
+      "department": "Utilities",
+      "sla_hours": 6
+    },
+    {
+      "id": 6,
+      "name": "Illegal Encroachments",
+      "icon": "🚧",
+      "department": "Enforcement",
+      "sla_hours": 168
+    },
+    {
+      "id": 7,
+      "name": "Broken Traffic Lights",
+      "icon": "🚦",
+      "department": "Traffic Police",
+      "sla_hours": 48
+    },
+    {
+      "id": 8,
+      "name": "Stray Animals",
+      "icon": "🐶",
+      "department": "Animal Welfare",
+      "sla_hours": 24
+    }
+  ],
+  "issues": [
+    {
+      "id": "NF000001",
+      "category": "Stray Animals",
+      "category_id": 8,
+      "title": "Stray Animals issue at Koramangala, Bangalore",
+      "description": "Reported stray animals causing inconvenience to residents in Koramangala",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946,
+        "city": "Bangalore",
+        "area": "Koramangala"
+      },
+      "status": "Resolved",
+      "priority": "Low",
+      "created_date": "2025-05-31T07:20:06.431183",
+      "department": "Animal Welfare",
+      "sla_hours": 24,
+      "upvotes": 21,
+      "comments": 2,
+      "estimated_resolution": "2025-06-01T07:20:06.431183",
+      "reporter": "User2065",
+      "photo_available": false
+    },
+    {
+      "id": "NF000002",
+      "category": "Broken Traffic Lights",
+      "category_id": 7,
+      "title": "Broken Traffic Lights issue at Andheri West, Mumbai",
+      "description": "Reported broken traffic lights causing inconvenience to residents in Andheri West",
+      "location": {
+        "lat": 19.076,
+        "lng": 72.8777,
+        "city": "Mumbai",
+        "area": "Andheri West"
+      },
+      "status": "In Progress",
+      "priority": "High",
+      "created_date": "2025-07-15T07:20:06.431232",
+      "department": "Traffic Police",
+      "sla_hours": 48,
+      "upvotes": 4,
+      "comments": 3,
+      "estimated_resolution": "2025-07-17T07:20:06.431232",
+      "reporter": "User6521",
+      "photo_available": true
+    },
+    {
+      "id": "NF000003",
+      "category": "Open Manholes",
+      "category_id": 5,
+      "title": "Open Manholes issue at Satellite, Ahmedabad",
+      "description": "Reported open manholes causing inconvenience to residents in Satellite",
+      "location": {
+        "lat": 23.0225,
+        "lng": 72.5714,
+        "city": "Ahmedabad",
+        "area": "Satellite"
+      },
+      "status": "In Progress",
+      "priority": "High",
+      "created_date": "2025-05-28T07:20:06.431256",
+      "department": "Utilities",
+      "sla_hours": 6,
+      "upvotes": 38,
+      "comments": 13,
+      "estimated_resolution": "2025-05-28T13:20:06.431256",
+      "reporter": "User5741",
+      "photo_available": false
+    },
+    {
+      "id": "NF000004",
+      "category": "Garbage Dumps",
+      "category_id": 2,
+      "title": "Garbage Dumps issue at Satellite, Ahmedabad",
+      "description": "Reported garbage dumps causing inconvenience to residents in Satellite",
+      "location": {
+        "lat": 23.0225,
+        "lng": 72.5714,
+        "city": "Ahmedabad",
+        "area": "Satellite"
+      },
+      "status": "Closed",
+      "priority": "Low",
+      "created_date": "2025-05-27T07:20:06.431275",
+      "department": "Sanitation",
+      "sla_hours": 12,
+      "upvotes": 32,
+      "comments": 11,
+      "estimated_resolution": "2025-05-27T19:20:06.431275",
+      "reporter": "User9124",
+      "photo_available": false
+    },
+    {
+      "id": "NF000005",
+      "category": "Potholes",
+      "category_id": 1,
+      "title": "Potholes issue at Anna Nagar, Chennai",
+      "description": "Reported potholes causing inconvenience to residents in Anna Nagar",
+      "location": {
+        "lat": 13.0827,
+        "lng": 80.2707,
+        "city": "Chennai",
+        "area": "Anna Nagar"
+      },
+      "status": "In Progress",
+      "priority": "Low",
+      "created_date": "2025-05-24T07:20:06.431291",
+      "department": "Public Works",
+      "sla_hours": 48,
+      "upvotes": 6,
+      "comments": 4,
+      "estimated_resolution": "2025-05-26T07:20:06.431291",
+      "reporter": "User7181",
+      "photo_available": false
+    },
+    {
+      "id": "NF000006",
+      "category": "Broken Traffic Lights",
+      "category_id": 7,
+      "title": "Broken Traffic Lights issue at Baner, Pune",
+      "description": "Reported broken traffic lights causing inconvenience to residents in Baner",
+      "location": {
+        "lat": 18.5204,
+        "lng": 73.8567,
+        "city": "Pune",
+        "area": "Baner"
+      },
+      "status": "In Progress",
+      "priority": "Low",
+      "created_date": "2025-07-14T07:20:06.431307",
+      "department": "Traffic Police",
+      "sla_hours": 48,
+      "upvotes": 19,
+      "comments": 4,
+      "estimated_resolution": "2025-07-16T07:20:06.431307",
+      "reporter": "User4271",
+      "photo_available": true
+    },
+    {
+      "id": "NF000007",
+      "category": "Garbage Dumps",
+      "category_id": 2,
+      "title": "Garbage Dumps issue at Baner, Pune",
+      "description": "Reported garbage dumps causing inconvenience to residents in Baner",
+      "location": {
+        "lat": 18.5204,
+        "lng": 73.8567,
+        "city": "Pune",
+        "area": "Baner"
+      },
+      "status": "Resolved",
+      "priority": "Low",
+      "created_date": "2025-06-24T07:20:06.431323",
+      "department": "Sanitation",
+      "sla_hours": 12,
+      "upvotes": 35,
+      "comments": 4,
+      "estimated_resolution": "2025-06-24T19:20:06.431323",
+      "reporter": "User1081",
+      "photo_available": true
+    },
+    {
+      "id": "NF000008",
+      "category": "Stray Animals",
+      "category_id": 8,
+      "title": "Stray Animals issue at Salt Lake, Kolkata",
+      "description": "Reported stray animals causing inconvenience to residents in Salt Lake",
+      "location": {
+        "lat": 22.5726,
+        "lng": 88.3639,
+        "city": "Kolkata",
+        "area": "Salt Lake"
+      },
+      "status": "Resolved",
+      "priority": "Medium",
+      "created_date": "2025-05-15T07:20:06.431339",
+      "department": "Animal Welfare",
+      "sla_hours": 24,
+      "upvotes": 30,
+      "comments": 13,
+      "estimated_resolution": "2025-05-16T07:20:06.431339",
+      "reporter": "User9432",
+      "photo_available": true
+    },
+    {
+      "id": "NF000009",
+      "category": "Streetlight Outages",
+      "category_id": 4,
+      "title": "Streetlight Outages issue at Salt Lake, Kolkata",
+      "description": "Reported streetlight outages causing inconvenience to residents in Salt Lake",
+      "location": {
+        "lat": 22.5726,
+        "lng": 88.3639,
+        "city": "Kolkata",
+        "area": "Salt Lake"
+      },
+      "status": "In Progress",
+      "priority": "Medium",
+      "created_date": "2025-07-14T07:20:06.431354",
+      "department": "Electricity",
+      "sla_hours": 72,
+      "upvotes": 18,
+      "comments": 14,
+      "estimated_resolution": "2025-07-17T07:20:06.431354",
+      "reporter": "User9418",
+      "photo_available": false
+    },
+    {
+      "id": "NF000010",
+      "category": "Stray Animals",
+      "category_id": 8,
+      "title": "Stray Animals issue at Anna Nagar, Chennai",
+      "description": "Reported stray animals causing inconvenience to residents in Anna Nagar",
+      "location": {
+        "lat": 13.0827,
+        "lng": 80.2707,
+        "city": "Chennai",
+        "area": "Anna Nagar"
+      },
+      "status": "In Progress",
+      "priority": "High",
+      "created_date": "2025-06-21T07:20:06.431376",
+      "department": "Animal Welfare",
+      "sla_hours": 24,
+      "upvotes": 25,
+      "comments": 8,
+      "estimated_resolution": "2025-06-22T07:20:06.431376",
+      "reporter": "User5451",
+      "photo_available": true
+    },
+    {
+      "id": "NF000011",
+      "category": "Stray Animals",
+      "category_id": 8,
+      "title": "Stray Animals issue at Anna Nagar, Chennai",
+      "description": "Reported stray animals causing inconvenience to residents in Anna Nagar",
+      "location": {
+        "lat": 13.0827,
+        "lng": 80.2707,
+        "city": "Chennai",
+        "area": "Anna Nagar"
+      },
+      "status": "In Progress",
+      "priority": "High",
+      "created_date": "2025-06-25T07:20:06.431398",
+      "department": "Animal Welfare",
+      "sla_hours": 24,
+      "upvotes": 38,
+      "comments": 15,
+      "estimated_resolution": "2025-06-26T07:20:06.431398",
+      "reporter": "User7419",
+      "photo_available": false
+    },
+    {
+      "id": "NF000012",
+      "category": "Streetlight Outages",
+      "category_id": 4,
+      "title": "Streetlight Outages issue at Baner, Pune",
+      "description": "Reported streetlight outages causing inconvenience to residents in Baner",
+      "location": {
+        "lat": 18.5204,
+        "lng": 73.8567,
+        "city": "Pune",
+        "area": "Baner"
+      },
+      "status": "In Progress",
+      "priority": "High",
+      "created_date": "2025-05-07T07:20:06.431418",
+      "department": "Electricity",
+      "sla_hours": 72,
+      "upvotes": 9,
+      "comments": 1,
+      "estimated_resolution": "2025-05-10T07:20:06.431418",
+      "reporter": "User6773",
+      "photo_available": true
+    },
+    {
+      "id": "NF000013",
+      "category": "Broken Traffic Lights",
+      "category_id": 7,
+      "title": "Broken Traffic Lights issue at Satellite, Ahmedabad",
+      "description": "Reported broken traffic lights causing inconvenience to residents in Satellite",
+      "location": {
+        "lat": 23.0225,
+        "lng": 72.5714,
+        "city": "Ahmedabad",
+        "area": "Satellite"
+      },
+      "status": "Resolved",
+      "priority": "High",
+      "created_date": "2025-06-17T07:20:06.431440",
+      "department": "Traffic Police",
+      "sla_hours": 48,
+      "upvotes": 48,
+      "comments": 7,
+      "estimated_resolution": "2025-06-19T07:20:06.431440",
+      "reporter": "User5388",
+      "photo_available": false
+    },
+    {
+      "id": "NF000014",
+      "category": "Illegal Encroachments",
+      "category_id": 6,
+      "title": "Illegal Encroachments issue at Koramangala, Bangalore",
+      "description": "Reported illegal encroachments causing inconvenience to residents in Koramangala",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946,
+        "city": "Bangalore",
+        "area": "Koramangala"
+      },
+      "status": "In Progress",
+      "priority": "High",
+      "created_date": "2025-04-26T07:20:06.431454",
+      "department": "Enforcement",
+      "sla_hours": 168,
+      "upvotes": 50,
+      "comments": 3,
+      "estimated_resolution": "2025-05-03T07:20:06.431454",
+      "reporter": "User7731",
+      "photo_available": true
+    },
+    {
+      "id": "NF000015",
+      "category": "Broken Traffic Lights",
+      "category_id": 7,
+      "title": "Broken Traffic Lights issue at Andheri West, Mumbai",
+      "description": "Reported broken traffic lights causing inconvenience to residents in Andheri West",
+      "location": {
+        "lat": 19.076,
+        "lng": 72.8777,
+        "city": "Mumbai",
+        "area": "Andheri West"
+      },
+      "status": "Resolved",
+      "priority": "High",
+      "created_date": "2025-05-08T07:20:06.431470",
+      "department": "Traffic Police",
+      "sla_hours": 48,
+      "upvotes": 19,
+      "comments": 15,
+      "estimated_resolution": "2025-05-10T07:20:06.431470",
+      "reporter": "User8470",
+      "photo_available": true
+    },
+    {
+      "id": "NF000016",
+      "category": "Potholes",
+      "category_id": 1,
+      "title": "Potholes issue at Koramangala, Bangalore",
+      "description": "Reported potholes causing inconvenience to residents in Koramangala",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946,
+        "city": "Bangalore",
+        "area": "Koramangala"
+      },
+      "status": "Resolved",
+      "priority": "High",
+      "created_date": "2025-05-27T07:20:06.431487",
+      "department": "Public Works",
+      "sla_hours": 48,
+      "upvotes": 45,
+      "comments": 2,
+      "estimated_resolution": "2025-05-29T07:20:06.431487",
+      "reporter": "User7501",
+      "photo_available": true
+    },
+    {
+      "id": "NF000017",
+      "category": "Open Manholes",
+      "category_id": 5,
+      "title": "Open Manholes issue at Salt Lake, Kolkata",
+      "description": "Reported open manholes causing inconvenience to residents in Salt Lake",
+      "location": {
+        "lat": 22.5726,
+        "lng": 88.3639,
+        "city": "Kolkata",
+        "area": "Salt Lake"
+      },
+      "status": "Resolved",
+      "priority": "High",
+      "created_date": "2025-05-28T07:20:06.431502",
+      "department": "Utilities",
+      "sla_hours": 6,
+      "upvotes": 34,
+      "comments": 9,
+      "estimated_resolution": "2025-05-28T13:20:06.431502",
+      "reporter": "User8169",
+      "photo_available": true
+    },
+    {
+      "id": "NF000018",
+      "category": "Open Manholes",
+      "category_id": 5,
+      "title": "Open Manholes issue at Andheri West, Mumbai",
+      "description": "Reported open manholes causing inconvenience to residents in Andheri West",
+      "location": {
+        "lat": 19.076,
+        "lng": 72.8777,
+        "city": "Mumbai",
+        "area": "Andheri West"
+      },
+      "status": "Resolved",
+      "priority": "High",
+      "created_date": "2025-06-07T07:20:06.431516",
+      "department": "Utilities",
+      "sla_hours": 6,
+      "upvotes": 49,
+      "comments": 7,
+      "estimated_resolution": "2025-06-07T13:20:06.431516",
+      "reporter": "User7123",
+      "photo_available": true
+    },
+    {
+      "id": "NF000019",
+      "category": "Potholes",
+      "category_id": 1,
+      "title": "Potholes issue at Anna Nagar, Chennai",
+      "description": "Reported potholes causing inconvenience to residents in Anna Nagar",
+      "location": {
+        "lat": 13.0827,
+        "lng": 80.2707,
+        "city": "Chennai",
+        "area": "Anna Nagar"
+      },
+      "status": "Closed",
+      "priority": "High",
+      "created_date": "2025-05-12T07:20:06.431530",
+      "department": "Public Works",
+      "sla_hours": 48,
+      "upvotes": 22,
+      "comments": 8,
+      "estimated_resolution": "2025-05-14T07:20:06.431530",
+      "reporter": "User7752",
+      "photo_available": true
+    },
+    {
+      "id": "NF000020",
+      "category": "Stray Animals",
+      "category_id": 8,
+      "title": "Stray Animals issue at Connaught Place, New Delhi",
+      "description": "Reported stray animals causing inconvenience to residents in Connaught Place",
+      "location": {
+        "lat": 28.6139,
+        "lng": 77.209,
+        "city": "New Delhi",
+        "area": "Connaught Place"
+      },
+      "status": "In Progress",
+      "priority": "Low",
+      "created_date": "2025-07-10T07:20:06.431544",
+      "department": "Animal Welfare",
+      "sla_hours": 24,
+      "upvotes": 29,
+      "comments": 6,
+      "estimated_resolution": "2025-07-11T07:20:06.431544",
+      "reporter": "User7951",
+      "photo_available": true
+    },
+    {
+      "id": "NF000021",
+      "category": "Garbage Dumps",
+      "category_id": 2,
+      "title": "Garbage Dumps issue at Connaught Place, New Delhi",
+      "description": "Reported garbage dumps causing inconvenience to residents in Connaught Place",
+      "location": {
+        "lat": 28.6139,
+        "lng": 77.209,
+        "city": "New Delhi",
+        "area": "Connaught Place"
+      },
+      "status": "Forwarded to Authority",
+      "priority": "Medium",
+      "created_date": "2025-07-12T07:20:06.431559",
+      "department": "Sanitation",
+      "sla_hours": 12,
+      "upvotes": 42,
+      "comments": 1,
+      "estimated_resolution": "2025-07-12T19:20:06.431559",
+      "reporter": "User8734",
+      "photo_available": true
+    },
+    {
+      "id": "NF000022",
+      "category": "Streetlight Outages",
+      "category_id": 4,
+      "title": "Streetlight Outages issue at Anna Nagar, Chennai",
+      "description": "Reported streetlight outages causing inconvenience to residents in Anna Nagar",
+      "location": {
+        "lat": 13.0827,
+        "lng": 80.2707,
+        "city": "Chennai",
+        "area": "Anna Nagar"
+      },
+      "status": "Resolved",
+      "priority": "Low",
+      "created_date": "2025-05-11T07:20:06.431573",
+      "department": "Electricity",
+      "sla_hours": 72,
+      "upvotes": 1,
+      "comments": 12,
+      "estimated_resolution": "2025-05-14T07:20:06.431573",
+      "reporter": "User6190",
+      "photo_available": false
+    },
+    {
+      "id": "NF000023",
+      "category": "Potholes",
+      "category_id": 1,
+      "title": "Potholes issue at HITEC City, Hyderabad",
+      "description": "Reported potholes causing inconvenience to residents in HITEC City",
+      "location": {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "city": "Hyderabad",
+        "area": "HITEC City"
+      },
+      "status": "Closed",
+      "priority": "High",
+      "created_date": "2025-06-24T07:20:06.431590",
+      "department": "Public Works",
+      "sla_hours": 48,
+      "upvotes": 20,
+      "comments": 7,
+      "estimated_resolution": "2025-06-26T07:20:06.431590",
+      "reporter": "User5375",
+      "photo_available": true
+    },
+    {
+      "id": "NF000024",
+      "category": "Broken Traffic Lights",
+      "category_id": 7,
+      "title": "Broken Traffic Lights issue at Salt Lake, Kolkata",
+      "description": "Reported broken traffic lights causing inconvenience to residents in Salt Lake",
+      "location": {
+        "lat": 22.5726,
+        "lng": 88.3639,
+        "city": "Kolkata",
+        "area": "Salt Lake"
+      },
+      "status": "In Progress",
+      "priority": "Low",
+      "created_date": "2025-07-06T07:20:06.431604",
+      "department": "Traffic Police",
+      "sla_hours": 48,
+      "upvotes": 45,
+      "comments": 7,
+      "estimated_resolution": "2025-07-08T07:20:06.431604",
+      "reporter": "User5525",
+      "photo_available": false
+    },
+    {
+      "id": "NF000025",
+      "category": "Stray Animals",
+      "category_id": 8,
+      "title": "Stray Animals issue at Andheri West, Mumbai",
+      "description": "Reported stray animals causing inconvenience to residents in Andheri West",
+      "location": {
+        "lat": 19.076,
+        "lng": 72.8777,
+        "city": "Mumbai",
+        "area": "Andheri West"
+      },
+      "status": "Closed",
+      "priority": "Low",
+      "created_date": "2025-06-22T07:20:06.431618",
+      "department": "Animal Welfare",
+      "sla_hours": 24,
+      "upvotes": 20,
+      "comments": 2,
+      "estimated_resolution": "2025-06-23T07:20:06.431618",
+      "reporter": "User7941",
+      "photo_available": true
+    },
+    {
+      "id": "NF000026",
+      "category": "Illegal Encroachments",
+      "category_id": 6,
+      "title": "Illegal Encroachments issue at Baner, Pune",
+      "description": "Reported illegal encroachments causing inconvenience to residents in Baner",
+      "location": {
+        "lat": 18.5204,
+        "lng": 73.8567,
+        "city": "Pune",
+        "area": "Baner"
+      },
+      "status": "Closed",
+      "priority": "Medium",
+      "created_date": "2025-06-28T07:20:06.431672",
+      "department": "Enforcement",
+      "sla_hours": 168,
+      "upvotes": 25,
+      "comments": 8,
+      "estimated_resolution": "2025-07-05T07:20:06.431672",
+      "reporter": "User7594",
+      "photo_available": true
+    },
+    {
+      "id": "NF000027",
+      "category": "Illegal Encroachments",
+      "category_id": 6,
+      "title": "Illegal Encroachments issue at Satellite, Ahmedabad",
+      "description": "Reported illegal encroachments causing inconvenience to residents in Satellite",
+      "location": {
+        "lat": 23.0225,
+        "lng": 72.5714,
+        "city": "Ahmedabad",
+        "area": "Satellite"
+      },
+      "status": "Closed",
+      "priority": "Medium",
+      "created_date": "2025-05-14T07:20:06.431690",
+      "department": "Enforcement",
+      "sla_hours": 168,
+      "upvotes": 19,
+      "comments": 2,
+      "estimated_resolution": "2025-05-21T07:20:06.431690",
+      "reporter": "User9136",
+      "photo_available": false
+    },
+    {
+      "id": "NF000028",
+      "category": "Broken Traffic Lights",
+      "category_id": 7,
+      "title": "Broken Traffic Lights issue at Satellite, Ahmedabad",
+      "description": "Reported broken traffic lights causing inconvenience to residents in Satellite",
+      "location": {
+        "lat": 23.0225,
+        "lng": 72.5714,
+        "city": "Ahmedabad",
+        "area": "Satellite"
+      },
+      "status": "In Progress",
+      "priority": "High",
+      "created_date": "2025-05-14T07:20:06.431712",
+      "department": "Traffic Police",
+      "sla_hours": 48,
+      "upvotes": 39,
+      "comments": 2,
+      "estimated_resolution": "2025-05-16T07:20:06.431712",
+      "reporter": "User4111",
+      "photo_available": true
+    },
+    {
+      "id": "NF000029",
+      "category": "Waterlogging",
+      "category_id": 3,
+      "title": "Waterlogging issue at HITEC City, Hyderabad",
+      "description": "Reported waterlogging causing inconvenience to residents in HITEC City",
+      "location": {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "city": "Hyderabad",
+        "area": "HITEC City"
+      },
+      "status": "Closed",
+      "priority": "Medium",
+      "created_date": "2025-06-18T07:20:06.431727",
+      "department": "Drainage",
+      "sla_hours": 24,
+      "upvotes": 10,
+      "comments": 11,
+      "estimated_resolution": "2025-06-19T07:20:06.431727",
+      "reporter": "User9245",
+      "photo_available": false
+    },
+    {
+      "id": "NF000030",
+      "category": "Waterlogging",
+      "category_id": 3,
+      "title": "Waterlogging issue at HITEC City, Hyderabad",
+      "description": "Reported waterlogging causing inconvenience to residents in HITEC City",
+      "location": {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "city": "Hyderabad",
+        "area": "HITEC City"
+      },
+      "status": "In Progress",
+      "priority": "Medium",
+      "created_date": "2025-07-12T07:20:06.431741",
+      "department": "Drainage",
+      "sla_hours": 24,
+      "upvotes": 12,
+      "comments": 2,
+      "estimated_resolution": "2025-07-13T07:20:06.431741",
+      "reporter": "User6673",
+      "photo_available": false
+    },
+    {
+      "id": "NF000031",
+      "category": "Illegal Encroachments",
+      "category_id": 6,
+      "title": "Illegal Encroachments issue at Baner, Pune",
+      "description": "Reported illegal encroachments causing inconvenience to residents in Baner",
+      "location": {
+        "lat": 18.5204,
+        "lng": 73.8567,
+        "city": "Pune",
+        "area": "Baner"
+      },
+      "status": "In Progress",
+      "priority": "Low",
+      "created_date": "2025-04-22T07:20:06.431755",
+      "department": "Enforcement",
+      "sla_hours": 168,
+      "upvotes": 28,
+      "comments": 4,
+      "estimated_resolution": "2025-04-29T07:20:06.431755",
+      "reporter": "User5665",
+      "photo_available": false
+    },
+    {
+      "id": "NF000032",
+      "category": "Illegal Encroachments",
+      "category_id": 6,
+      "title": "Illegal Encroachments issue at Connaught Place, New Delhi",
+      "description": "Reported illegal encroachments causing inconvenience to residents in Connaught Place",
+      "location": {
+        "lat": 28.6139,
+        "lng": 77.209,
+        "city": "New Delhi",
+        "area": "Connaught Place"
+      },
+      "status": "In Progress",
+      "priority": "High",
+      "created_date": "2025-07-05T07:20:06.431770",
+      "department": "Enforcement",
+      "sla_hours": 168,
+      "upvotes": 34,
+      "comments": 14,
+      "estimated_resolution": "2025-07-12T07:20:06.431770",
+      "reporter": "User6162",
+      "photo_available": false
+    },
+    {
+      "id": "NF000033",
+      "category": "Broken Traffic Lights",
+      "category_id": 7,
+      "title": "Broken Traffic Lights issue at Salt Lake, Kolkata",
+      "description": "Reported broken traffic lights causing inconvenience to residents in Salt Lake",
+      "location": {
+        "lat": 22.5726,
+        "lng": 88.3639,
+        "city": "Kolkata",
+        "area": "Salt Lake"
+      },
+      "status": "Closed",
+      "priority": "High",
+      "created_date": "2025-05-25T07:20:06.431788",
+      "department": "Traffic Police",
+      "sla_hours": 48,
+      "upvotes": 28,
+      "comments": 3,
+      "estimated_resolution": "2025-05-27T07:20:06.431788",
+      "reporter": "User9443",
+      "photo_available": true
+    },
+    {
+      "id": "NF000034",
+      "category": "Streetlight Outages",
+      "category_id": 4,
+      "title": "Streetlight Outages issue at Koramangala, Bangalore",
+      "description": "Reported streetlight outages causing inconvenience to residents in Koramangala",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946,
+        "city": "Bangalore",
+        "area": "Koramangala"
+      },
+      "status": "In Progress",
+      "priority": "High",
+      "created_date": "2025-05-10T07:20:06.431803",
+      "department": "Electricity",
+      "sla_hours": 72,
+      "upvotes": 20,
+      "comments": 0,
+      "estimated_resolution": "2025-05-13T07:20:06.431803",
+      "reporter": "User2491",
+      "photo_available": true
+    },
+    {
+      "id": "NF000035",
+      "category": "Potholes",
+      "category_id": 1,
+      "title": "Potholes issue at Anna Nagar, Chennai",
+      "description": "Reported potholes causing inconvenience to residents in Anna Nagar",
+      "location": {
+        "lat": 13.0827,
+        "lng": 80.2707,
+        "city": "Chennai",
+        "area": "Anna Nagar"
+      },
+      "status": "In Progress",
+      "priority": "High",
+      "created_date": "2025-06-02T07:20:06.431817",
+      "department": "Public Works",
+      "sla_hours": 48,
+      "upvotes": 27,
+      "comments": 6,
+      "estimated_resolution": "2025-06-04T07:20:06.431817",
+      "reporter": "User7664",
+      "photo_available": false
+    },
+    {
+      "id": "NF000036",
+      "category": "Waterlogging",
+      "category_id": 3,
+      "title": "Waterlogging issue at Baner, Pune",
+      "description": "Reported waterlogging causing inconvenience to residents in Baner",
+      "location": {
+        "lat": 18.5204,
+        "lng": 73.8567,
+        "city": "Pune",
+        "area": "Baner"
+      },
+      "status": "In Progress",
+      "priority": "High",
+      "created_date": "2025-04-21T07:20:06.431831",
+      "department": "Drainage",
+      "sla_hours": 24,
+      "upvotes": 25,
+      "comments": 14,
+      "estimated_resolution": "2025-04-22T07:20:06.431831",
+      "reporter": "User4217",
+      "photo_available": true
+    },
+    {
+      "id": "NF000037",
+      "category": "Garbage Dumps",
+      "category_id": 2,
+      "title": "Garbage Dumps issue at Andheri West, Mumbai",
+      "description": "Reported garbage dumps causing inconvenience to residents in Andheri West",
+      "location": {
+        "lat": 19.076,
+        "lng": 72.8777,
+        "city": "Mumbai",
+        "area": "Andheri West"
+      },
+      "status": "Closed",
+      "priority": "High",
+      "created_date": "2025-04-21T07:20:06.431849",
+      "department": "Sanitation",
+      "sla_hours": 12,
+      "upvotes": 20,
+      "comments": 12,
+      "estimated_resolution": "2025-04-21T19:20:06.431849",
+      "reporter": "User4618",
+      "photo_available": false
+    },
+    {
+      "id": "NF000038",
+      "category": "Illegal Encroachments",
+      "category_id": 6,
+      "title": "Illegal Encroachments issue at Baner, Pune",
+      "description": "Reported illegal encroachments causing inconvenience to residents in Baner",
+      "location": {
+        "lat": 18.5204,
+        "lng": 73.8567,
+        "city": "Pune",
+        "area": "Baner"
+      },
+      "status": "Closed",
+      "priority": "Low",
+      "created_date": "2025-05-20T07:20:06.431863",
+      "department": "Enforcement",
+      "sla_hours": 168,
+      "upvotes": 26,
+      "comments": 12,
+      "estimated_resolution": "2025-05-27T07:20:06.431863",
+      "reporter": "User8939",
+      "photo_available": false
+    },
+    {
+      "id": "NF000039",
+      "category": "Potholes",
+      "category_id": 1,
+      "title": "Potholes issue at Andheri West, Mumbai",
+      "description": "Reported potholes causing inconvenience to residents in Andheri West",
+      "location": {
+        "lat": 19.076,
+        "lng": 72.8777,
+        "city": "Mumbai",
+        "area": "Andheri West"
+      },
+      "status": "Closed",
+      "priority": "Low",
+      "created_date": "2025-05-02T07:20:06.431878",
+      "department": "Public Works",
+      "sla_hours": 48,
+      "upvotes": 4,
+      "comments": 6,
+      "estimated_resolution": "2025-05-04T07:20:06.431878",
+      "reporter": "User5197",
+      "photo_available": false
+    },
+    {
+      "id": "NF000040",
+      "category": "Stray Animals",
+      "category_id": 8,
+      "title": "Stray Animals issue at HITEC City, Hyderabad",
+      "description": "Reported stray animals causing inconvenience to residents in HITEC City",
+      "location": {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "city": "Hyderabad",
+        "area": "HITEC City"
+      },
+      "status": "In Progress",
+      "priority": "High",
+      "created_date": "2025-06-02T07:20:06.431892",
+      "department": "Animal Welfare",
+      "sla_hours": 24,
+      "upvotes": 27,
+      "comments": 12,
+      "estimated_resolution": "2025-06-03T07:20:06.431892",
+      "reporter": "User3823",
+      "photo_available": false
+    },
+    {
+      "id": "NF000041",
+      "category": "Waterlogging",
+      "category_id": 3,
+      "title": "Waterlogging issue at Baner, Pune",
+      "description": "Reported waterlogging causing inconvenience to residents in Baner",
+      "location": {
+        "lat": 18.5204,
+        "lng": 73.8567,
+        "city": "Pune",
+        "area": "Baner"
+      },
+      "status": "In Progress",
+      "priority": "Low",
+      "created_date": "2025-04-21T07:20:06.431907",
+      "department": "Drainage",
+      "sla_hours": 24,
+      "upvotes": 3,
+      "comments": 14,
+      "estimated_resolution": "2025-04-22T07:20:06.431907",
+      "reporter": "User5222",
+      "photo_available": true
+    },
+    {
+      "id": "NF000042",
+      "category": "Open Manholes",
+      "category_id": 5,
+      "title": "Open Manholes issue at Connaught Place, New Delhi",
+      "description": "Reported open manholes causing inconvenience to residents in Connaught Place",
+      "location": {
+        "lat": 28.6139,
+        "lng": 77.209,
+        "city": "New Delhi",
+        "area": "Connaught Place"
+      },
+      "status": "Resolved",
+      "priority": "Low",
+      "created_date": "2025-07-02T07:20:06.431922",
+      "department": "Utilities",
+      "sla_hours": 6,
+      "upvotes": 28,
+      "comments": 14,
+      "estimated_resolution": "2025-07-02T13:20:06.431922",
+      "reporter": "User7699",
+      "photo_available": false
+    },
+    {
+      "id": "NF000043",
+      "category": "Waterlogging",
+      "category_id": 3,
+      "title": "Waterlogging issue at Connaught Place, New Delhi",
+      "description": "Reported waterlogging causing inconvenience to residents in Connaught Place",
+      "location": {
+        "lat": 28.6139,
+        "lng": 77.209,
+        "city": "New Delhi",
+        "area": "Connaught Place"
+      },
+      "status": "Closed",
+      "priority": "Low",
+      "created_date": "2025-05-24T07:20:06.431942",
+      "department": "Drainage",
+      "sla_hours": 24,
+      "upvotes": 2,
+      "comments": 3,
+      "estimated_resolution": "2025-05-25T07:20:06.431942",
+      "reporter": "User2568",
+      "photo_available": false
+    },
+    {
+      "id": "NF000044",
+      "category": "Waterlogging",
+      "category_id": 3,
+      "title": "Waterlogging issue at Satellite, Ahmedabad",
+      "description": "Reported waterlogging causing inconvenience to residents in Satellite",
+      "location": {
+        "lat": 23.0225,
+        "lng": 72.5714,
+        "city": "Ahmedabad",
+        "area": "Satellite"
+      },
+      "status": "In Progress",
+      "priority": "Low",
+      "created_date": "2025-07-16T07:20:06.431956",
+      "department": "Drainage",
+      "sla_hours": 24,
+      "upvotes": 4,
+      "comments": 3,
+      "estimated_resolution": "2025-07-17T07:20:06.431956",
+      "reporter": "User7917",
+      "photo_available": true
+    },
+    {
+      "id": "NF000045",
+      "category": "Garbage Dumps",
+      "category_id": 2,
+      "title": "Garbage Dumps issue at Salt Lake, Kolkata",
+      "description": "Reported garbage dumps causing inconvenience to residents in Salt Lake",
+      "location": {
+        "lat": 22.5726,
+        "lng": 88.3639,
+        "city": "Kolkata",
+        "area": "Salt Lake"
+      },
+      "status": "In Progress",
+      "priority": "Low",
+      "created_date": "2025-04-27T07:20:06.431970",
+      "department": "Sanitation",
+      "sla_hours": 12,
+      "upvotes": 50,
+      "comments": 8,
+      "estimated_resolution": "2025-04-27T19:20:06.431970",
+      "reporter": "User5304",
+      "photo_available": true
+    },
+    {
+      "id": "NF000046",
+      "category": "Potholes",
+      "category_id": 1,
+      "title": "Potholes issue at Salt Lake, Kolkata",
+      "description": "Reported potholes causing inconvenience to residents in Salt Lake",
+      "location": {
+        "lat": 22.5726,
+        "lng": 88.3639,
+        "city": "Kolkata",
+        "area": "Salt Lake"
+      },
+      "status": "Resolved",
+      "priority": "Low",
+      "created_date": "2025-05-20T07:20:06.431984",
+      "department": "Public Works",
+      "sla_hours": 48,
+      "upvotes": 10,
+      "comments": 7,
+      "estimated_resolution": "2025-05-22T07:20:06.431984",
+      "reporter": "User8530",
+      "photo_available": true
+    },
+    {
+      "id": "NF000047",
+      "category": "Waterlogging",
+      "category_id": 3,
+      "title": "Waterlogging issue at Connaught Place, New Delhi",
+      "description": "Reported waterlogging causing inconvenience to residents in Connaught Place",
+      "location": {
+        "lat": 28.6139,
+        "lng": 77.209,
+        "city": "New Delhi",
+        "area": "Connaught Place"
+      },
+      "status": "Closed",
+      "priority": "High",
+      "created_date": "2025-05-21T07:20:06.431998",
+      "department": "Drainage",
+      "sla_hours": 24,
+      "upvotes": 26,
+      "comments": 12,
+      "estimated_resolution": "2025-05-22T07:20:06.431998",
+      "reporter": "User7253",
+      "photo_available": false
+    },
+    {
+      "id": "NF000048",
+      "category": "Illegal Encroachments",
+      "category_id": 6,
+      "title": "Illegal Encroachments issue at Satellite, Ahmedabad",
+      "description": "Reported illegal encroachments causing inconvenience to residents in Satellite",
+      "location": {
+        "lat": 23.0225,
+        "lng": 72.5714,
+        "city": "Ahmedabad",
+        "area": "Satellite"
+      },
+      "status": "Closed",
+      "priority": "Low",
+      "created_date": "2025-06-17T07:20:06.432012",
+      "department": "Enforcement",
+      "sla_hours": 168,
+      "upvotes": 44,
+      "comments": 11,
+      "estimated_resolution": "2025-06-24T07:20:06.432012",
+      "reporter": "User7094",
+      "photo_available": true
+    },
+    {
+      "id": "NF000049",
+      "category": "Waterlogging",
+      "category_id": 3,
+      "title": "Waterlogging issue at Koramangala, Bangalore",
+      "description": "Reported waterlogging causing inconvenience to residents in Koramangala",
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946,
+        "city": "Bangalore",
+        "area": "Koramangala"
+      },
+      "status": "Closed",
+      "priority": "Medium",
+      "created_date": "2025-04-28T07:20:06.432026",
+      "department": "Drainage",
+      "sla_hours": 24,
+      "upvotes": 6,
+      "comments": 11,
+      "estimated_resolution": "2025-04-29T07:20:06.432026",
+      "reporter": "User4144",
+      "photo_available": true
+    },
+    {
+      "id": "NF000050",
+      "category": "Streetlight Outages",
+      "category_id": 4,
+      "title": "Streetlight Outages issue at HITEC City, Hyderabad",
+      "description": "Reported streetlight outages causing inconvenience to residents in HITEC City",
+      "location": {
+        "lat": 17.385,
+        "lng": 78.4867,
+        "city": "Hyderabad",
+        "area": "HITEC City"
+      },
+      "status": "In Progress",
+      "priority": "Medium",
+      "created_date": "2025-05-13T07:20:06.432040",
+      "department": "Electricity",
+      "sla_hours": 72,
+      "upvotes": 45,
+      "comments": 1,
+      "estimated_resolution": "2025-05-16T07:20:06.432040",
+      "reporter": "User5737",
+      "photo_available": true
+    }
+  ],
+  "users": [
+    {
+      "id": "user1",
+      "role": "Visitor",
+      "reports_count": 9,
+      "city": "New Delhi",
+      "joined_date": "2024-11-10T07:20:06.432059"
+    },
+    {
+      "id": "user2",
+      "role": "Registered User",
+      "reports_count": 13,
+      "city": "Kolkata",
+      "joined_date": "2025-01-04T07:20:06.432070"
+    },
+    {
+      "id": "user3",
+      "role": "Visitor",
+      "reports_count": 18,
+      "city": "Pune",
+      "joined_date": "2024-09-05T07:20:06.432079"
+    },
+    {
+      "id": "user4",
+      "role": "Visitor",
+      "reports_count": 11,
+      "city": "Mumbai",
+      "joined_date": "2025-01-02T07:20:06.432086"
+    },
+    {
+      "id": "user5",
+      "role": "Visitor",
+      "reports_count": 6,
+      "city": "New Delhi",
+      "joined_date": "2025-06-11T07:20:06.432094"
+    },
+    {
+      "id": "user6",
+      "role": "Visitor",
+      "reports_count": 2,
+      "city": "Chennai",
+      "joined_date": "2024-07-26T07:20:06.432101"
+    },
+    {
+      "id": "user7",
+      "role": "Registered User",
+      "reports_count": 8,
+      "city": "Mumbai",
+      "joined_date": "2024-11-07T07:20:06.432108"
+    },
+    {
+      "id": "user8",
+      "role": "Registered User",
+      "reports_count": 20,
+      "city": "Hyderabad",
+      "joined_date": "2024-08-15T07:20:06.432115"
+    },
+    {
+      "id": "user9",
+      "role": "Registered User",
+      "reports_count": 6,
+      "city": "Ahmedabad",
+      "joined_date": "2025-06-04T07:20:06.432121"
+    },
+    {
+      "id": "user10",
+      "role": "Registered User",
+      "reports_count": 7,
+      "city": "New Delhi",
+      "joined_date": "2025-06-02T07:20:06.432128"
+    },
+    {
+      "id": "user11",
+      "role": "Registered User",
+      "reports_count": 14,
+      "city": "Pune",
+      "joined_date": "2025-06-10T07:20:06.432135"
+    },
+    {
+      "id": "user12",
+      "role": "Visitor",
+      "reports_count": 13,
+      "city": "Chennai",
+      "joined_date": "2024-11-18T07:20:06.432142"
+    },
+    {
+      "id": "user13",
+      "role": "Registered User",
+      "reports_count": 1,
+      "city": "Bangalore",
+      "joined_date": "2025-04-18T07:20:06.432148"
+    },
+    {
+      "id": "user14",
+      "role": "Visitor",
+      "reports_count": 22,
+      "city": "Kolkata",
+      "joined_date": "2024-09-29T07:20:06.432155"
+    },
+    {
+      "id": "user15",
+      "role": "Visitor",
+      "reports_count": 16,
+      "city": "Kolkata",
+      "joined_date": "2024-11-12T07:20:06.432161"
+    },
+    {
+      "id": "user16",
+      "role": "Visitor",
+      "reports_count": 20,
+      "city": "Pune",
+      "joined_date": "2024-11-11T07:20:06.432168"
+    },
+    {
+      "id": "user17",
+      "role": "Registered User",
+      "reports_count": 5,
+      "city": "Pune",
+      "joined_date": "2025-06-17T07:20:06.432175"
+    },
+    {
+      "id": "user18",
+      "role": "Visitor",
+      "reports_count": 20,
+      "city": "Ahmedabad",
+      "joined_date": "2024-08-02T07:20:06.432181"
+    },
+    {
+      "id": "user19",
+      "role": "Visitor",
+      "reports_count": 15,
+      "city": "Bangalore",
+      "joined_date": "2025-04-07T07:20:06.432188"
+    },
+    {
+      "id": "user20",
+      "role": "Visitor",
+      "reports_count": 1,
+      "city": "Chennai",
+      "joined_date": "2024-07-21T07:20:06.432195"
+    },
+    {
+      "id": "user21",
+      "role": "Visitor",
+      "reports_count": 23,
+      "city": "Mumbai",
+      "joined_date": "2024-11-21T07:20:06.432201"
+    },
+    {
+      "id": "user22",
+      "role": "Visitor",
+      "reports_count": 23,
+      "city": "Hyderabad",
+      "joined_date": "2025-01-29T07:20:06.432208"
+    },
+    {
+      "id": "user23",
+      "role": "Registered User",
+      "reports_count": 10,
+      "city": "Kolkata",
+      "joined_date": "2025-01-19T07:20:06.432223"
+    },
+    {
+      "id": "user24",
+      "role": "Visitor",
+      "reports_count": 19,
+      "city": "Ahmedabad",
+      "joined_date": "2024-09-27T07:20:06.432230"
+    },
+    {
+      "id": "user25",
+      "role": "Registered User",
+      "reports_count": 7,
+      "city": "Chennai",
+      "joined_date": "2024-12-27T07:20:06.432236"
+    },
+    {
+      "id": "user26",
+      "role": "Visitor",
+      "reports_count": 15,
+      "city": "Pune",
+      "joined_date": "2025-04-25T07:20:06.432243"
+    },
+    {
+      "id": "user27",
+      "role": "Registered User",
+      "reports_count": 22,
+      "city": "Ahmedabad",
+      "joined_date": "2024-12-02T07:20:06.432250"
+    },
+    {
+      "id": "user28",
+      "role": "Registered User",
+      "reports_count": 12,
+      "city": "Pune",
+      "joined_date": "2024-10-16T07:20:06.432257"
+    },
+    {
+      "id": "user29",
+      "role": "Registered User",
+      "reports_count": 0,
+      "city": "Pune",
+      "joined_date": "2024-08-13T07:20:06.432263"
+    },
+    {
+      "id": "user30",
+      "role": "Visitor",
+      "reports_count": 17,
+      "city": "Chennai",
+      "joined_date": "2024-12-16T07:20:06.432270"
+    },
+    {
+      "id": "user31",
+      "role": "Registered User",
+      "reports_count": 25,
+      "city": "Mumbai",
+      "joined_date": "2024-10-25T07:20:06.432276"
+    },
+    {
+      "id": "user32",
+      "role": "Visitor",
+      "reports_count": 23,
+      "city": "Kolkata",
+      "joined_date": "2024-09-21T07:20:06.432283"
+    },
+    {
+      "id": "user33",
+      "role": "Visitor",
+      "reports_count": 14,
+      "city": "Hyderabad",
+      "joined_date": "2025-03-24T07:20:06.432290"
+    },
+    {
+      "id": "user34",
+      "role": "Visitor",
+      "reports_count": 3,
+      "city": "Hyderabad",
+      "joined_date": "2025-06-01T07:20:06.432298"
+    },
+    {
+      "id": "user35",
+      "role": "Registered User",
+      "reports_count": 14,
+      "city": "Chennai",
+      "joined_date": "2025-01-30T07:20:06.432305"
+    },
+    {
+      "id": "user36",
+      "role": "Visitor",
+      "reports_count": 14,
+      "city": "Kolkata",
+      "joined_date": "2025-05-14T07:20:06.432311"
+    },
+    {
+      "id": "user37",
+      "role": "Visitor",
+      "reports_count": 21,
+      "city": "Hyderabad",
+      "joined_date": "2025-02-09T07:20:06.432318"
+    },
+    {
+      "id": "user38",
+      "role": "Visitor",
+      "reports_count": 23,
+      "city": "Chennai",
+      "joined_date": "2025-05-13T07:20:06.432325"
+    },
+    {
+      "id": "user39",
+      "role": "Registered User",
+      "reports_count": 24,
+      "city": "Hyderabad",
+      "joined_date": "2025-01-26T07:20:06.432331"
+    },
+    {
+      "id": "user40",
+      "role": "Registered User",
+      "reports_count": 22,
+      "city": "Bangalore",
+      "joined_date": "2024-09-15T07:20:06.432337"
+    },
+    {
+      "id": "user41",
+      "role": "Visitor",
+      "reports_count": 4,
+      "city": "Hyderabad",
+      "joined_date": "2024-11-10T07:20:06.432344"
+    },
+    {
+      "id": "user42",
+      "role": "Registered User",
+      "reports_count": 19,
+      "city": "Kolkata",
+      "joined_date": "2025-01-29T07:20:06.432351"
+    },
+    {
+      "id": "user43",
+      "role": "Visitor",
+      "reports_count": 12,
+      "city": "Bangalore",
+      "joined_date": "2025-06-03T07:20:06.432357"
+    },
+    {
+      "id": "user44",
+      "role": "Registered User",
+      "reports_count": 20,
+      "city": "Kolkata",
+      "joined_date": "2025-05-14T07:20:06.432363"
+    },
+    {
+      "id": "user45",
+      "role": "Visitor",
+      "reports_count": 6,
+      "city": "Chennai",
+      "joined_date": "2025-05-27T07:20:06.432370"
+    },
+    {
+      "id": "user46",
+      "role": "Registered User",
+      "reports_count": 21,
+      "city": "New Delhi",
+      "joined_date": "2024-07-28T07:20:06.432376"
+    },
+    {
+      "id": "user47",
+      "role": "Registered User",
+      "reports_count": 20,
+      "city": "Kolkata",
+      "joined_date": "2024-11-12T07:20:06.432383"
+    },
+    {
+      "id": "user48",
+      "role": "Visitor",
+      "reports_count": 7,
+      "city": "Mumbai",
+      "joined_date": "2025-01-22T07:20:06.432389"
+    },
+    {
+      "id": "user49",
+      "role": "Registered User",
+      "reports_count": 15,
+      "city": "Pune",
+      "joined_date": "2024-11-15T07:20:06.432395"
+    },
+    {
+      "id": "user50",
+      "role": "Visitor",
+      "reports_count": 23,
+      "city": "Bangalore",
+      "joined_date": "2024-11-05T07:20:06.432402"
+    },
+    {
+      "id": "user51",
+      "role": "Visitor",
+      "reports_count": 15,
+      "city": "Kolkata",
+      "joined_date": "2024-11-20T07:20:06.432408"
+    },
+    {
+      "id": "user52",
+      "role": "Visitor",
+      "reports_count": 0,
+      "city": "Kolkata",
+      "joined_date": "2024-11-10T07:20:06.432415"
+    },
+    {
+      "id": "user53",
+      "role": "Registered User",
+      "reports_count": 16,
+      "city": "Hyderabad",
+      "joined_date": "2024-10-09T07:20:06.432421"
+    },
+    {
+      "id": "user54",
+      "role": "Visitor",
+      "reports_count": 17,
+      "city": "Bangalore",
+      "joined_date": "2024-08-05T07:20:06.432428"
+    },
+    {
+      "id": "user55",
+      "role": "Registered User",
+      "reports_count": 14,
+      "city": "Kolkata",
+      "joined_date": "2024-12-29T07:20:06.432434"
+    },
+    {
+      "id": "user56",
+      "role": "Visitor",
+      "reports_count": 5,
+      "city": "Bangalore",
+      "joined_date": "2025-01-21T07:20:06.432441"
+    },
+    {
+      "id": "user57",
+      "role": "Visitor",
+      "reports_count": 2,
+      "city": "Ahmedabad",
+      "joined_date": "2025-04-23T07:20:06.432447"
+    },
+    {
+      "id": "user58",
+      "role": "Visitor",
+      "reports_count": 24,
+      "city": "Ahmedabad",
+      "joined_date": "2025-05-24T07:20:06.432454"
+    },
+    {
+      "id": "user59",
+      "role": "Visitor",
+      "reports_count": 16,
+      "city": "Pune",
+      "joined_date": "2025-02-13T07:20:06.432460"
+    },
+    {
+      "id": "user60",
+      "role": "Visitor",
+      "reports_count": 10,
+      "city": "Hyderabad",
+      "joined_date": "2024-10-10T07:20:06.432467"
+    },
+    {
+      "id": "user61",
+      "role": "Visitor",
+      "reports_count": 22,
+      "city": "Bangalore",
+      "joined_date": "2024-11-08T07:20:06.432473"
+    },
+    {
+      "id": "user62",
+      "role": "Registered User",
+      "reports_count": 6,
+      "city": "Ahmedabad",
+      "joined_date": "2024-08-03T07:20:06.432480"
+    },
+    {
+      "id": "user63",
+      "role": "Registered User",
+      "reports_count": 12,
+      "city": "Bangalore",
+      "joined_date": "2024-07-30T07:20:06.432487"
+    },
+    {
+      "id": "user64",
+      "role": "Registered User",
+      "reports_count": 15,
+      "city": "Hyderabad",
+      "joined_date": "2024-08-13T07:20:06.432493"
+    },
+    {
+      "id": "user65",
+      "role": "Registered User",
+      "reports_count": 17,
+      "city": "Hyderabad",
+      "joined_date": "2025-03-06T07:20:06.432503"
+    },
+    {
+      "id": "user66",
+      "role": "Registered User",
+      "reports_count": 7,
+      "city": "Bangalore",
+      "joined_date": "2024-10-07T07:20:06.432510"
+    },
+    {
+      "id": "user67",
+      "role": "Registered User",
+      "reports_count": 21,
+      "city": "New Delhi",
+      "joined_date": "2024-12-03T07:20:06.432517"
+    },
+    {
+      "id": "user68",
+      "role": "Registered User",
+      "reports_count": 22,
+      "city": "Mumbai",
+      "joined_date": "2025-01-09T07:20:06.432524"
+    },
+    {
+      "id": "user69",
+      "role": "Visitor",
+      "reports_count": 19,
+      "city": "New Delhi",
+      "joined_date": "2024-12-19T07:20:06.432530"
+    },
+    {
+      "id": "user70",
+      "role": "Registered User",
+      "reports_count": 10,
+      "city": "Bangalore",
+      "joined_date": "2024-09-23T07:20:06.432537"
+    },
+    {
+      "id": "user71",
+      "role": "Visitor",
+      "reports_count": 15,
+      "city": "Pune",
+      "joined_date": "2024-11-09T07:20:06.432544"
+    },
+    {
+      "id": "user72",
+      "role": "Registered User",
+      "reports_count": 13,
+      "city": "New Delhi",
+      "joined_date": "2025-02-14T07:20:06.432550"
+    },
+    {
+      "id": "user73",
+      "role": "Visitor",
+      "reports_count": 8,
+      "city": "Bangalore",
+      "joined_date": "2024-08-03T07:20:06.432557"
+    },
+    {
+      "id": "user74",
+      "role": "Visitor",
+      "reports_count": 19,
+      "city": "Pune",
+      "joined_date": "2025-03-22T07:20:06.432563"
+    },
+    {
+      "id": "user75",
+      "role": "Visitor",
+      "reports_count": 6,
+      "city": "Hyderabad",
+      "joined_date": "2024-10-08T07:20:06.432569"
+    },
+    {
+      "id": "user76",
+      "role": "Registered User",
+      "reports_count": 23,
+      "city": "Hyderabad",
+      "joined_date": "2024-08-03T07:20:06.432576"
+    },
+    {
+      "id": "user77",
+      "role": "Registered User",
+      "reports_count": 23,
+      "city": "Ahmedabad",
+      "joined_date": "2024-08-24T07:20:06.432582"
+    },
+    {
+      "id": "user78",
+      "role": "Registered User",
+      "reports_count": 20,
+      "city": "Mumbai",
+      "joined_date": "2025-05-29T07:20:06.432590"
+    },
+    {
+      "id": "user79",
+      "role": "Registered User",
+      "reports_count": 2,
+      "city": "Ahmedabad",
+      "joined_date": "2024-11-12T07:20:06.432597"
+    },
+    {
+      "id": "user80",
+      "role": "Registered User",
+      "reports_count": 1,
+      "city": "Bangalore",
+      "joined_date": "2024-10-10T07:20:06.432631"
+    },
+    {
+      "id": "user81",
+      "role": "Registered User",
+      "reports_count": 17,
+      "city": "Mumbai",
+      "joined_date": "2024-08-07T07:20:06.432642"
+    },
+    {
+      "id": "user82",
+      "role": "Visitor",
+      "reports_count": 22,
+      "city": "Bangalore",
+      "joined_date": "2025-03-09T07:20:06.432649"
+    },
+    {
+      "id": "user83",
+      "role": "Registered User",
+      "reports_count": 11,
+      "city": "Kolkata",
+      "joined_date": "2025-01-08T07:20:06.432655"
+    },
+    {
+      "id": "user84",
+      "role": "Visitor",
+      "reports_count": 7,
+      "city": "Chennai",
+      "joined_date": "2024-10-17T07:20:06.432662"
+    },
+    {
+      "id": "user85",
+      "role": "Registered User",
+      "reports_count": 12,
+      "city": "Mumbai",
+      "joined_date": "2024-07-20T07:20:06.432669"
+    },
+    {
+      "id": "user86",
+      "role": "Visitor",
+      "reports_count": 18,
+      "city": "Pune",
+      "joined_date": "2025-05-03T07:20:06.432675"
+    },
+    {
+      "id": "user87",
+      "role": "Visitor",
+      "reports_count": 4,
+      "city": "Kolkata",
+      "joined_date": "2025-03-10T07:20:06.432686"
+    },
+    {
+      "id": "user88",
+      "role": "Registered User",
+      "reports_count": 4,
+      "city": "Pune",
+      "joined_date": "2024-12-27T07:20:06.432692"
+    },
+    {
+      "id": "user89",
+      "role": "Registered User",
+      "reports_count": 23,
+      "city": "Kolkata",
+      "joined_date": "2024-12-14T07:20:06.432699"
+    },
+    {
+      "id": "user90",
+      "role": "Registered User",
+      "reports_count": 24,
+      "city": "Ahmedabad",
+      "joined_date": "2024-11-15T07:20:06.432711"
+    },
+    {
+      "id": "user91",
+      "role": "Moderator",
+      "reports_count": 5,
+      "city": "Hyderabad",
+      "joined_date": "2024-12-07T07:20:06.432718"
+    },
+    {
+      "id": "user92",
+      "role": "Government Official",
+      "reports_count": 13,
+      "city": "Kolkata",
+      "joined_date": "2025-02-27T07:20:06.432725"
+    },
+    {
+      "id": "user93",
+      "role": "Moderator",
+      "reports_count": 15,
+      "city": "Chennai",
+      "joined_date": "2024-09-04T07:20:06.432732"
+    },
+    {
+      "id": "user94",
+      "role": "Government Official",
+      "reports_count": 1,
+      "city": "Bangalore",
+      "joined_date": "2024-09-06T07:20:06.432739"
+    },
+    {
+      "id": "user95",
+      "role": "Government Official",
+      "reports_count": 9,
+      "city": "Bangalore",
+      "joined_date": "2025-04-04T07:20:06.432745"
+    },
+    {
+      "id": "user96",
+      "role": "Government Official",
+      "reports_count": 7,
+      "city": "Kolkata",
+      "joined_date": "2024-11-23T07:20:06.432755"
+    },
+    {
+      "id": "user97",
+      "role": "Moderator",
+      "reports_count": 4,
+      "city": "Ahmedabad",
+      "joined_date": "2024-10-17T07:20:06.432762"
+    },
+    {
+      "id": "user98",
+      "role": "Government Official",
+      "reports_count": 7,
+      "city": "Hyderabad",
+      "joined_date": "2025-03-25T07:20:06.432769"
+    },
+    {
+      "id": "user99",
+      "role": "Government Official",
+      "reports_count": 19,
+      "city": "Pune",
+      "joined_date": "2025-01-29T07:20:06.432775"
+    },
+    {
+      "id": "user100",
+      "role": "Government Official",
+      "reports_count": 4,
+      "city": "Mumbai",
+      "joined_date": "2025-03-03T07:20:06.432782"
+    }
+  ],
+  "departments": {
+    "Public Works": {
+      "total_issues": 7,
+      "resolved_issues": 5,
+      "resolution_rate": 71.4,
+      "avg_resolution_time": 67,
+      "active_issues": 2
+    },
+    "Sanitation": {
+      "total_issues": 5,
+      "resolved_issues": 3,
+      "resolution_rate": 60.0,
+      "avg_resolution_time": 119,
+      "active_issues": 2
+    },
+    "Drainage": {
+      "total_issues": 8,
+      "resolved_issues": 4,
+      "resolution_rate": 50.0,
+      "avg_resolution_time": 69,
+      "active_issues": 4
+    },
+    "Electricity": {
+      "total_issues": 5,
+      "resolved_issues": 1,
+      "resolution_rate": 20.0,
+      "avg_resolution_time": 52,
+      "active_issues": 4
+    },
+    "Utilities": {
+      "total_issues": 4,
+      "resolved_issues": 3,
+      "resolution_rate": 75.0,
+      "avg_resolution_time": 116,
+      "active_issues": 1
+    },
+    "Enforcement": {
+      "total_issues": 7,
+      "resolved_issues": 4,
+      "resolution_rate": 57.1,
+      "avg_resolution_time": 48,
+      "active_issues": 3
+    },
+    "Traffic Police": {
+      "total_issues": 7,
+      "resolved_issues": 3,
+      "resolution_rate": 42.9,
+      "avg_resolution_time": 22,
+      "active_issues": 4
+    },
+    "Animal Welfare": {
+      "total_issues": 7,
+      "resolved_issues": 3,
+      "resolution_rate": 42.9,
+      "avg_resolution_time": 15,
+      "active_issues": 4
+    }
+  },
+  "platform_stats": {
+    "total_reports": 50,
+    "resolved_reports": 26,
+    "active_users": 98,
+    "departments_connected": 8,
+    "avg_response_time": "18 hours",
+    "citizen_satisfaction": "78%",
+    "cities_covered": 8
+  },
+  "locations": [
+    {
+      "lat": 28.6139,
+      "lng": 77.209,
+      "city": "New Delhi",
+      "area": "Connaught Place"
+    },
+    {
+      "lat": 19.076,
+      "lng": 72.8777,
+      "city": "Mumbai",
+      "area": "Andheri West"
+    },
+    {
+      "lat": 12.9716,
+      "lng": 77.5946,
+      "city": "Bangalore",
+      "area": "Koramangala"
+    },
+    {
+      "lat": 13.0827,
+      "lng": 80.2707,
+      "city": "Chennai",
+      "area": "Anna Nagar"
+    },
+    {
+      "lat": 22.5726,
+      "lng": 88.3639,
+      "city": "Kolkata",
+      "area": "Salt Lake"
+    },
+    {
+      "lat": 18.5204,
+      "lng": 73.8567,
+      "city": "Pune",
+      "area": "Baner"
+    },
+    {
+      "lat": 23.0225,
+      "lng": 72.5714,
+      "city": "Ahmedabad",
+      "area": "Satellite"
+    },
+    {
+      "lat": 17.385,
+      "lng": 78.4867,
+      "city": "Hyderabad",
+      "area": "HITEC City"
+    }
+  ]
+}

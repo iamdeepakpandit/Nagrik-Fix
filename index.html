@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NagrikFix - Report. Resolve. Reform.</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container flex justify-between items-center">
+            <div class="nav-brand">
+                <img src="https://pplx-res.cloudinary.com/image/upload/v1751132688/pplx_project_search_images/316a6e325346c90bcdc87a200b1a60b5ca0257c5.jpg" alt="Government Logo" class="nav-logo">
+                <div>
+                    <h2 class="nav-title">NagrikFix</h2>
+                    <p class="nav-tagline">Report. Resolve. Reform.</p>
+                </div>
+            </div>
+            <div class="nav-links">
+                <a href="#home" class="nav-link active" data-page="home">Home</a>
+                <a href="#report" class="nav-link" data-page="report">Report Issue</a>
+                <a href="#track" class="nav-link" data-page="track">Track Complaint</a>
+                <a href="#map" class="nav-link" data-page="map">Issue Map</a>
+                <a href="#citizen" class="nav-link" data-page="citizen">Citizen Dashboard</a>
+                <a href="#authorities" class="nav-link" data-page="authorities">Authorities</a>
+                <a href="#about" class="nav-link" data-page="about">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Homepage -->
+    <section id="home" class="page active">
+        <!-- Hero Section -->
+        <div class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Make Your City Better</h1>
+                        <p class="hero-subtitle">Report civic issues instantly and track their resolution. Together, let's build a cleaner, safer India.</p>
+                        <button class="btn btn--primary btn--lg" id="reportNowBtn">
+                            <i class="fas fa-plus"></i> Report an Issue
+                        </button>
+                        <div class="hero-stats">
+                            <div class="stat">
+                                <span class="stat-number" data-count="2450">0</span>
+                                <span class="stat-label">Issues Reported</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" data-count="1911">0</span>
+                                <span class="stat-label">Issues Resolved</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number" data-count="127">0</span>
+                                <span class="stat-label">Cities Covered</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1752909558/pplx_project_search_images/ebaf07fa8bc0dc5337fd6a02bbaf004c6d2d69c5.jpg" alt="Municipal Building">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Statistics Dashboard -->
+        <div class="stats-section">
+            <div class="container">
+                <h2>Platform Impact</h2>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <i class="fas fa-users"></i>
+                        <h3>15,420</h3>
+                        <p>Active Citizens</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-building"></i>
+                        <h3>45</h3>
+                        <p>Connected Departments</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-clock"></i>
+                        <h3>18 hrs</h3>
+                        <p>Avg Response Time</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="fas fa-star"></i>
+                        <h3>78%</h3>
+                        <p>Satisfaction Rate</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Issues Map -->
+        <div class="map-preview-section">
+            <div class="container">
+                <h2>Recent Issues Near You</h2>
+                <div class="map-container" id="homeMap">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p>Interactive Map Loading...</p>
+                        <div class="map-markers">
+                            <div class="marker pothole" data-tooltip="Pothole - Andheri West"></div>
+                            <div class="marker garbage" data-tooltip="Garbage Dump - Connaught Place"></div>
+                            <div class="marker streetlight" data-tooltip="Streetlight - Koramangala"></div>
+                            <div class="marker waterlog" data-tooltip="Waterlogging - Anna Nagar"></div>
+                            <div class="marker manhole" data-tooltip="Open Manhole - Baner"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Success Stories -->
+        <div class="testimonials-section">
+            <div class="container">
+                <h2>Success Stories</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <p>"Within 24 hours of reporting, the pothole near my office was fixed. Amazing response!"</p>
+                        <div class="testimonial-author">
+                            <strong>Priya Sharma</strong>
+                            <span>Mumbai Resident</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"The garbage dump issue in our locality was resolved in just 8 hours. Thank you NagrikFix!"</p>
+                        <div class="testimonial-author">
+                            <strong>Rajesh Kumar</strong>
+                            <span>Delhi Resident</span>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>"Finally, a platform that connects us directly with authorities. Our streetlights are working again!"</p>
+                        <div class="testimonial-author">
+                            <strong>Anita Desai</strong>
+                            <span>Bangalore Resident</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Report Issue Page -->
+    <section id="report" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h1>Report a Civic Issue</h1>
+                <p>Help us make your city better by reporting issues in your area</p>
+            </div>
+            
+            <form class="report-form" id="reportForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label class="form-label" for="category">Issue Category *</label>
+                        <select class="form-control" id="category" required>
+                            <option value="">Select an issue type</option>
+                            <option value="potholes">🕳️ Potholes</option>
+                            <option value="garbage">🗑️ Garbage Dumps</option>
+                            <option value="waterlogging">💧 Waterlogging</option>
+                            <option value="streetlight">💡 Streetlight Outages</option>
+                            <option value="manhole">⚠️ Open Manholes</option>
+                            <option value="encroachment">🚧 Illegal Encroachments</option>
+                            <option value="traffic">🚦 Broken Traffic Lights</option>
+                            <option value="animals">🐶 Stray Animals</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="location">Location *</label>
+                        <input type="text" class="form-control" id="location" placeholder="Enter address or area" required>
+                        <button type="button" class="location-btn" id="useGpsBtn">
+                            <i class="fas fa-location-arrow"></i> Use GPS
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="description">Description *</label>
+                    <textarea class="form-control" id="description" rows="4" placeholder="Describe the issue in detail..." required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Upload Photo/Video</label>
+                    <div class="file-upload-area" id="fileUpload">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <p>Click to upload or drag files here</p>
+                        <input type="file" id="fileInput" accept="image/*,video/*" style="display: none;">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <div class="checkbox-wrapper">
+                        <input type="checkbox" id="anonymous" name="anonymous">
+                        <label for="anonymous">Report anonymously</label>
+                    </div>
+                </div>
+
+                <div class="form-group contact-details" id="contactDetails">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="contactName">Name</label>
+                            <input type="text" class="form-control" id="contactName" placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contactPhone">Phone</label>
+                            <input type="tel" class="form-control" id="contactPhone" placeholder="Your phone number">
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn--primary btn--full-width">
+                    <i class="fas fa-paper-plane"></i> Submit Report
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Track Complaint Page -->
+    <section id="track" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h1>Track Your Complaint</h1>
+                <p>Check the status of your reported issues</p>
+            </div>
+
+            <div class="track-search">
+                <div class="form-group">
+                    <label class="form-label" for="ticketNumber">Enter Ticket Number, Email or Phone</label>
+                    <div class="search-input-group">
+                        <input type="text" class="form-control" id="ticketNumber" placeholder="e.g., NF000001">
+                        <button type="button" class="btn btn--primary" id="searchTicketBtn">
+                            <i class="fas fa-search"></i> Search
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="track-results" id="trackResults" style="display: none;">
+                <div class="complaint-card">
+                    <div class="complaint-header">
+                        <div class="complaint-id">
+                            <h3 id="complaintId">NF000001</h3>
+                            <span class="complaint-category" id="complaintCategory">Potholes</span>
+                        </div>
+                        <div class="complaint-status">
+                            <span class="status status--info" id="complaintStatus">In Progress</span>
+                        </div>
+                    </div>
+
+                    <div class="complaint-details">
+                        <p><strong>Location:</strong> <span id="complaintLocation">Andheri West, Mumbai</span></p>
+                        <p><strong>Reported:</strong> <span id="complaintDate">July 15, 2025</span></p>
+                        <p><strong>Department:</strong> <span id="complaintDepartment">Public Works</span></p>
+                        <p><strong>Description:</strong> <span id="complaintDescription">Large pothole causing traffic issues</span></p>
+                    </div>
+
+                    <div class="progress-tracker">
+                        <div class="progress-step completed">
+                            <div class="step-icon"><i class="fas fa-check"></i></div>
+                            <div class="step-content">
+                                <h4>Under Review</h4>
+                                <p>July 15, 2025 - 2:30 PM</p>
+                            </div>
+                        </div>
+                        <div class="progress-step completed">
+                            <div class="step-icon"><i class="fas fa-check"></i></div>
+                            <div class="step-content">
+                                <h4>Forwarded to Authority</h4>
+                                <p>July 15, 2025 - 5:45 PM</p>
+                            </div>
+                        </div>
+                        <div class="progress-step active">
+                            <div class="step-icon"><i class="fas fa-cog"></i></div>
+                            <div class="step-content">
+                                <h4>In Progress</h4>
+                                <p>July 16, 2025 - 10:15 AM</p>
+                            </div>
+                        </div>
+                        <div class="progress-step">
+                            <div class="step-icon"><i class="fas fa-flag-checkered"></i></div>
+                            <div class="step-content">
+                                <h4>Resolved</h4>
+                                <p>Expected by July 17, 2025</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="complaint-actions">
+                        <div class="upvote-section">
+                            <button class="upvote-btn" id="upvoteBtn">
+                                <i class="fas fa-thumbs-up"></i> <span id="upvoteCount">23</span>
+                            </button>
+                            <span>citizens support this</span>
+                        </div>
+                        <button class="btn btn--outline">Add Comment</button>
+                        <button class="btn btn--outline">Share Update</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Issue Map Page -->
+    <section id="map" class="page">
+        <div class="container">
+            <div class="page-header">
+                <h1>Live Issue Map</h1>
+                <p>View all reported issues in your area</p>
+            </div>
+
+            <div class="map-filters">
+                <div class="filter-group">
+                    <label>Filter by Category:</label>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-category="all">All Issues</button>
+                        <button class="filter-btn" data-category="potholes">🕳️ Potholes</button>
+                        <button class="filter-btn" data-category="garbage">🗑️ Garbage</button>
+                        <button class="filter-btn" data-category="streetlight">💡 Streetlights</button>
+                        <button class="filter-btn" data-category="waterlogging">💧 Waterlog</button>
+                    </div>
+                </div>
+                <div class="filter-group">
+                    <label>View Mode:</label>
+                    <div class="toggle-buttons">
+                        <button class="toggle-btn active" data-mode="markers">Markers</button>
+                        <button class="toggle-btn" data-mode="heatmap">Heat Map</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="interactive-map" id="interactiveMap">
+                <div class="map-legend">
+                    <h4>Legend</h4>
+                    <div class="legend-item"><span class="marker-dot pothole"></span> Potholes</div>
+                    <div class="legend-item"><span class="marker-dot garbage"></span> Garbage</div>
+                    <div class="legend-item"><span class="marker-dot streetlight"></span> Streetlights</div>
+                    <div class="legend-item"><span class="marker-dot waterlog"></span> Waterlogging</div>
+                    <div class="legend-item"><span class="marker-dot manhole"></span> Manholes</div>
+                </div>
+                
+                <div class="map-display">
+                    <div class="map-issues">
+                        <div class="issue-marker pothole" style="left: 20%; top: 30%;" data-issue="NF000001">
+                            <i class="fas fa-exclamation"></i>
+                        </div>
+                        <div class="issue-marker garbage resolved" style="left: 60%; top: 20%;" data-issue="NF000002">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div class="issue-marker streetlight" style="left: 80%; top: 60%;" data-issue="NF000003">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <div class="issue-marker waterlog" style="left: 40%; top: 70%;" data-issue="NF000004">
+                            <i class="fas fa-tint"></i>
+                        </div>
+                        <div class="issue-marker manhole" style="left: 70%; top: 40%;" data-issue="NF000005">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Citizen Dashboard -->
+    <section id="citizen" class="page">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1>Citizen Dashboard</h1>
+                <div class="user-info">
+                    <img src="https://via.placeholder.com/40x40/007B83/FFFFFF?text=U" alt="User" class="user-avatar">
+                    <div>
+                        <h3>Welcome, Citizen!</h3>
+                        <p>Member since July 2025</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="dashboard-stats">
+                <div class="dashboard-card">
+                    <h3>3</h3>
+                    <p>Reports Submitted</p>
+                    <i class="fas fa-file-alt"></i>
+                </div>
+                <div class="dashboard-card">
+                    <h3>2</h3>
+                    <p>Issues Resolved</p>
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <div class="dashboard-card">
+                    <h3>45</h3>
+                    <p>Community Impact</p>
+                    <i class="fas fa-users"></i>
+                </div>
+                <div class="dashboard-card">
+                    <h3>⭐</h3>
+                    <p>Active Citizen</p>
+                    <i class="fas fa-medal"></i>
+                </div>
+            </div>
+
+            <div class="my-reports">
+                <h2>My Reports</h2>
+                <div class="reports-list">
+                    <div class="report-item">
+                        <div class="report-info">
+                            <h4>NF000001 - Pothole</h4>
+                            <p>Andheri West, Mumbai</p>
+                            <small>Reported on July 15, 2025</small>
+                        </div>
+                        <div class="report-status">
+                            <span class="status status--warning">In Progress</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="report-item">
+                        <div class="report-info">
+                            <h4>NF000006 - Garbage Dump</h4>
+                            <p>Bandra East, Mumbai</p>
+                            <small>Reported on July 12, 2025</small>
+                        </div>
+                        <div class="report-status">
+                            <span class="status status--success">Resolved</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="report-item">
+                        <div class="report-info">
+                            <h4>NF000009 - Streetlight</h4>
+                            <p>Powai, Mumbai</p>
+                            <small>Reported on July 10, 2025</small>
+                        </div>
+                        <div class="report-status">
+                            <span class="status status--success">Resolved</span>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 100%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Authorities Dashboard -->
+    <section id="authorities" class="page">
+        <div class="container">
+            <div class="dashboard-header">
+                <h1>Authorities Dashboard</h1>
+                <div class="auth-login">
+                    <button class="btn btn--outline" id="authLoginBtn">
+                        <i class="fas fa-sign-in-alt"></i> Department Login
+                    </button>
+                </div>
+            </div>
+
+            <div class="authorities-overview">
+                <div class="department-stats">
+                    <div class="dept-card">
+                        <h3>Public Works</h3>
+                        <div class="dept-numbers">
+                            <span class="dept-total">89 Total</span>
+                            <span class="dept-resolved">67 Resolved</span>
+                            <span class="dept-rate success">75.3% Rate</span>
+                        </div>
+                        <div class="dept-time">Avg: 56 hours</div>
+                    </div>
+                    <div class="dept-card">
+                        <h3>Sanitation</h3>
+                        <div class="dept-numbers">
+                            <span class="dept-total">156 Total</span>
+                            <span class="dept-resolved">142 Resolved</span>
+                            <span class="dept-rate success">91.0% Rate</span>
+                        </div>
+                        <div class="dept-time">Avg: 14 hours</div>
+                    </div>
+                    <div class="dept-card">
+                        <h3>Drainage</h3>
+                        <div class="dept-numbers">
+                            <span class="dept-total">78 Total</span>
+                            <span class="dept-resolved">61 Resolved</span>
+                            <span class="dept-rate warning">78.2% Rate</span>
+                        </div>
+                        <div class="dept-time">Avg: 31 hours</div>
+                    </div>
+                    <div class="dept-card">
+                        <h3>Electricity</h3>
+                        <div class="dept-numbers">
+                            <span class="dept-total">45 Total</span>
+                            <span class="dept-resolved">38 Resolved</span>
+                            <span class="dept-rate success">84.4% Rate</span>
+                        </div>
+                        <div class="dept-time">Avg: 89 hours</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="authorities-actions">
+                <div class="action-buttons">
+                    <button class="btn btn--primary">
+                        <i class="fas fa-tasks"></i> Manage Issues
+                    </button>
+                    <button class="btn btn--secondary">
+                        <i class="fas fa-users"></i> Assign Teams
+                    </button>
+                    <button class="btn btn--secondary">
+                        <i class="fas fa-chart-bar"></i> View Analytics
+                    </button>
+                    <button class="btn btn--secondary">
+                        <i class="fas fa-download"></i> Export Reports
+                    </button>
+                </div>
+            </div>
+
+            <div class="recent-issues-auth">
+                <h2>Recent Issues Requiring Attention</h2>
+                <div class="issues-table">
+                    <div class="table-header">
+                        <span>Issue ID</span>
+                        <span>Category</span>
+                        <span>Location</span>
+                        <span>Priority</span>
+                        <span>Action</span>
+                    </div>
+                    <div class="table-row">
+                        <span>NF000001</span>
+                        <span>Potholes</span>
+                        <span>Andheri West</span>
+                        <span class="priority high">High</span>
+                        <button class="btn btn--sm btn--primary">Review</button>
+                    </div>
+                    <div class="table-row">
+                        <span>NF000003</span>
+                        <span>Streetlights</span>
+                        <span>Koramangala</span>
+                        <span class="priority medium">Medium</span>
+                        <button class="btn btn--sm btn--primary">Review</button>
+                    </div>
+                    <div class="table-row">
+                        <span>NF000005</span>
+                        <span>Open Manholes</span>
+                        <span>Baner</span>
+                        <span class="priority urgent">Urgent</span>
+                        <button class="btn btn--sm btn--primary">Review</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Page -->
+    <section id="about" class="page">
+        <div class="container">
+            <div class="about-hero">
+                <h1>About NagrikFix</h1>
+                <p class="about-subtitle">Empowering citizens to build better communities through civic engagement</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-section">
+                    <h2>Our Mission</h2>
+                    <p>NagrikFix bridges the gap between citizens and local authorities by providing a transparent, efficient platform for reporting and resolving civic issues. We believe that every citizen has the right to live in a clean, safe, and well-maintained environment.</p>
+                </div>
+
+                <div class="about-section">
+                    <h2>How It Works</h2>
+                    <div class="process-steps">
+                        <div class="process-step">
+                            <div class="step-number">1</div>
+                            <h3>Report</h3>
+                            <p>Citizens report civic issues through our platform with photos and location details.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">2</div>
+                            <h3>Route</h3>
+                            <p>Issues are automatically routed to the appropriate municipal department or authority.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">3</div>
+                            <h3>Resolve</h3>
+                            <p>Authorities take action to resolve the issue and update the status in real-time.</p>
+                        </div>
+                        <div class="process-step">
+                            <div class="step-number">4</div>
+                            <h3>Reform</h3>
+                            <p>Continuous feedback helps improve civic services and prevent future issues.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-section">
+                    <h2>Our Impact</h2>
+                    <div class="impact-grid">
+                        <div class="impact-item">
+                            <i class="fas fa-city"></i>
+                            <h3>127 Cities</h3>
+                            <p>Across India are using our platform</p>
+                        </div>
+                        <div class="impact-item">
+                            <i class="fas fa-users"></i>
+                            <h3>15,420 Citizens</h3>
+                            <p>Actively reporting and tracking issues</p>
+                        </div>
+                        <div class="impact-item">
+                            <i class="fas fa-check-circle"></i>
+                            <h3>78% Resolution</h3>
+                            <p>Success rate for reported issues</p>
+                        </div>
+                        <div class="impact-item">
+                            <i class="fas fa-clock"></i>
+                            <h3>18 Hours</h3>
+                            <p>Average response time from authorities</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Issue Details -->
+    <div id="issueModal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-header">
+                <h2 id="modalTitle">Issue Details</h2>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Issue details will be populated here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div id="successModal" class="modal">
+        <div class="modal-content success-modal">
+            <div class="success-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Issue Reported Successfully!</h2>
+            <div class="ticket-info">
+                <p>Your ticket number is:</p>
+                <h3 id="ticketNumber">NF000123</h3>
+                <p>Estimated resolution time: <strong id="estimatedTime">48 hours</strong></p>
+            </div>
+            <div class="success-actions">
+                <button class="btn btn--primary" id="trackNewIssue">Track This Issue</button>
+                <button class="btn btn--outline" id="closeSuccessModal">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
